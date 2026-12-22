@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <meta name="description" content="Aquinas English Learning Hub — learn, practise and prepare for examinations.">
+  <title>Aquinas English Learning Hub</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="manifest" href="manifest.webmanifest">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><div class="brand-mark">A<span>+</span></div><div><strong>Aquinas</strong><small>English Learning Hub</small></div></div>
+    <div class="nav-label">LEARNING SPACE</div>
+    <nav id="nav">
+      <button class="nav-item active" data-view="dashboard"><span>⌂</span> Dashboard</button>
+      <button class="nav-item" data-view="grammar"><span>▤</span> Grammar Centre</button>
+      <button class="nav-item" data-view="transformation"><span>⇄</span> Sentence Transformation</button>
+      <button class="nav-item" data-view="comprehension"><span>▧</span> Reading Comprehension</button>
+      <button class="nav-item" data-view="literature"><span>✦</span> Literature & Poetry</button>
+      <button class="nav-item" data-view="vocabulary"><span>⌕</span> Vocabulary & Allusions</button>
+      <button class="nav-item" data-view="writing"><span>✎</span> Writing Skills</button>
+      <button class="nav-item" data-view="papers"><span>▣</span> Past Papers</button>
+      <button class="nav-item" data-view="quiz"><span>◉</span> Quiz Practice</button>
+      <button class="nav-item" data-view="progress"><span>◫</span> My Progress</button>
+    </nav>
+    <div class="sidebar-bottom"><div class="goal-card"><div class="goal-icon">⚡</div><strong>Keep your streak alive</strong><p>A little practice every day builds confidence.</p><div class="mini-progress"><i id="goalProgress"></i></div><small id="goalLabel">Daily goal: 0 / 20 XP</small></div><button class="nav-item" id="themeToggle"><span>◐</span> Toggle appearance</button></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><button class="mobile-menu" id="mobileMenu" aria-label="Open menu">☰</button><div class="crumb">Aquinas English Learning Hub <span>/</span> <b id="crumb">Dashboard</b></div><div class="top-actions"><label class="searchbox">⌕ <input id="globalSearch" placeholder="Search lessons, topics..." aria-label="Search lessons"></label><button class="icon-btn" id="sinhaleseToggle" title="Show Sinhala support">සි</button><div class="avatar">S</div></div></header>
+    <section id="content" class="content" aria-live="polite"></section>
+    <footer>Built for focused learning · Your progress stays in this browser · <span id="offlineStatus">Offline-ready content</span></footer>
+  </main>
+</div>
+<div id="toast" class="toast" role="status"></div>
+<div id="modalRoot"></div>
+<script src="js/storage.js"></script><script src="js/quiz-engine.js"></script><script src="js/app.js"></script>
+</body></html>

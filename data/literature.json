@@ -1,0 +1,182 @@
+[
+  {
+    "id": "lit-skylark",
+    "title": "To a Skylark",
+    "poet": "Percy Bysshe Shelley",
+    "source": "55555.pdf",
+    "sourcePages": "poem questions visible on pages 1–3 of 50",
+    "sourceType": "past-paper-derived",
+    "themes": [
+      "Joy and inspiration",
+      "Nature",
+      "The limits of human happiness",
+      "The power of song"
+    ],
+    "overview": "The speaker addresses the skylark and admires its joyful, seemingly effortless song. The bird becomes an image of spontaneous poetic inspiration and a joy that human beings struggle to sustain.",
+    "devices": [
+      {
+        "name": "Simile",
+        "example": "The poem compares the skylark's song or presence with other joyful natural and musical images.",
+        "effect": "Builds a series of comparisons to communicate the bird's extraordinary song."
+      },
+      {
+        "name": "Apostrophe",
+        "example": "The speaker directly addresses the skylark.",
+        "effect": "Creates an intimate, celebratory tone."
+      }
+    ],
+    "examQuestions": [
+      "What inspired Shelley to write 'To a Skylark'?",
+      "Who is the speaker addressing in the poem?",
+      "What qualities of the skylark's song does the poet admire?",
+      "What does the skylark represent in the poem?"
+    ],
+    "modelAnswerStatus": "study-guide interpretation; not an official answer key"
+  },
+  {
+    "id": "lit-fidele",
+    "title": "Fear No More (Fidele)",
+    "poet": "William Shakespeare",
+    "source": "77777.pdf",
+    "sourcePages": "pages 7–9 of 26",
+    "sourceType": "past-paper-derived",
+    "themes": [
+      "Death",
+      "Equality in mortality",
+      "Release from worldly suffering",
+      "Consolation"
+    ],
+    "overview": "The song comforts the dead by presenting death as an end to worldly anxieties and social distinctions. Its repeated reassurance invites the listener to stop fearing the hardships of earthly life.",
+    "devices": [
+      {
+        "name": "Repetition",
+        "example": "The recurring phrase 'Fear no more'.",
+        "effect": "Creates a consoling refrain."
+      },
+      {
+        "name": "Metonymy",
+        "example": "Sceptre, learning and physic.",
+        "effect": "Represent political power, scholarship and medicine."
+      }
+    ],
+    "examQuestions": [
+      "What is the central theme of the poem?",
+      "What is the significance of 'Fear no more'?",
+      "What does the sceptre, learning and physic represent?"
+    ],
+    "modelAnswerStatus": "study-guide interpretation; not an official answer key"
+  },
+  {
+    "id": "lit-donkey",
+    "title": "The Donkey",
+    "poet": "G. K. Chesterton",
+    "source": "44444.pdf",
+    "sourcePages": "pages 7–9 of 50",
+    "sourceType": "past-paper-derived",
+    "themes": [
+      "Humility",
+      "Misjudgement",
+      "Hidden significance",
+      "Irony"
+    ],
+    "overview": "The poem presents the donkey as an apparently humble and mocked creature while suggesting that its history and role deserve a more thoughtful response. The examination asks about the speaker, the donkey's treatment, symbolism and the poem's central message.",
+    "devices": [
+      {
+        "name": "Irony",
+        "example": "The apparently lowly creature is associated with an extraordinary history.",
+        "effect": "Challenges assumptions based on outward appearance."
+      }
+    ],
+    "examQuestions": [
+      "Who is the speaker of the poem?",
+      "What does the donkey symbolize?",
+      "What is the central theme of 'The Donkey'?",
+      "Summarize the poem in 50–60 words."
+    ],
+    "modelAnswerStatus": "study-guide interpretation; verify against complete poem before official use"
+  },
+  {
+    "id": "lit-deep-love",
+    "title": "Deep Love",
+    "poet": "Not identified in the visible scan",
+    "source": "66666.pdf",
+    "sourcePages": "pages 2–4 of 50",
+    "sourceType": "past-paper-derived",
+    "themes": [
+      "Quiet affection",
+      "Patience",
+      "Endurance",
+      "Love beyond display"
+    ],
+    "overview": "The poem portrays deep love as quiet, patient and enduring. It contrasts genuine affection with showy declarations and emphasizes small, steady acts of care.",
+    "devices": [
+      {
+        "name": "Metaphor",
+        "example": "Deep love is compared to a river.",
+        "effect": "Suggests continuity, depth and steady movement."
+      }
+    ],
+    "examQuestions": [
+      "How is deep love portrayed in the second stanza?",
+      "How does deep love differ from worldly or shallow love?",
+      "What message does the poem convey about the nature of deep love?"
+    ],
+    "modelAnswerStatus": "study-guide interpretation; poet attribution requires source verification"
+  },
+  {
+    "id": "lit-reflections",
+    "title": "Reflections of the Heart",
+    "poet": "Not identified in the visible scan",
+    "source": "55555.pdf",
+    "sourcePages": "pages 3–5 of 50",
+    "sourceType": "past-paper-derived",
+    "themes": [
+      "Human identity",
+      "Kindness",
+      "Inner struggles",
+      "Human flaws and grace"
+    ],
+    "overview": "The poem considers the masks people wear, the relationship between kindness and hardship, and the ways laughter, struggle and affection shape human life.",
+    "devices": [
+      {
+        "name": "Contrast",
+        "example": "Kindness and struggle are presented together.",
+        "effect": "Shows the complexity of human experience."
+      }
+    ],
+    "examQuestions": [
+      "What does the poem suggest about the masks people wear?",
+      "How are moments of kindness portrayed?",
+      "What factors can lead people away from kindness?"
+    ],
+    "modelAnswerStatus": "study-guide interpretation; not an official answer key"
+  },
+  {
+    "id": "lit-together",
+    "title": "Together We Stand",
+    "poet": "Catherine Pulsifer",
+    "source": "77777.pdf",
+    "sourcePages": "pages 9–10 of 26",
+    "sourceType": "past-paper-derived",
+    "themes": [
+      "Unity",
+      "Equality",
+      "Community",
+      "Mutual support"
+    ],
+    "overview": "The poem encourages people to look beyond differences and treat neighbours, family and friends with respect. It presents unity and brotherhood as strengths in difficult times.",
+    "devices": [
+      {
+        "name": "Repetition",
+        "example": "The recurring idea that together people stand or fall.",
+        "effect": "Emphasizes collective responsibility."
+      }
+    ],
+    "examQuestions": [
+      "Who is the speaker of the poem?",
+      "What message does the poem convey about unity?",
+      "How does the poem encourage people to treat others?"
+    ],
+    "modelAnswerStatus": "study-guide interpretation; not an official answer key"
+  }
+]

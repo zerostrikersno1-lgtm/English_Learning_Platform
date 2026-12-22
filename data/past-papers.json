@@ -1,0 +1,84 @@
+[
+  {
+    "id": "pp-2024-comp",
+    "title": "Final – Comprehension (February 2024)",
+    "source": "44444.pdf",
+    "visiblePages": "1–8 (scan)",
+    "status": "source-indexed; full page-by-page transcription pending",
+    "sections": [
+      "Reading passages and short-answer questions",
+      "Multiple-choice comprehension",
+      "Vocabulary: word forms and meaning"
+    ],
+    "marks": "Visible cover indicates 3 hours; detailed question totals should be checked against the scan."
+  },
+  {
+    "id": "pp-2025-comp",
+    "title": "Final – Comprehension (January 2025)",
+    "source": "66666.pdf",
+    "visiblePages": "pages 8–13 (visible scan excerpt)",
+    "status": "source-indexed; full paper transcription pending",
+    "sections": [
+      "The Advent of Space Tourism",
+      "Reading questions",
+      "Poetry and allusion questions"
+    ],
+    "marks": "The visible cover indicates 3 hours."
+  },
+  {
+    "id": "pp-2024-lit",
+    "title": "Final – Literature (April 2024)",
+    "source": "33333.pdf",
+    "visiblePages": "pages 5–6 of 50 (visible scan excerpt)",
+    "status": "source-indexed; full paper transcription pending",
+    "sections": [
+      "Context of lines",
+      "Prescribed text",
+      "Literary devices",
+      "Poetry, fiction and drama essays"
+    ],
+    "marks": "Visible cover indicates 3 hours."
+  },
+  {
+    "id": "pp-2025-comp-2",
+    "title": "Final – Composition (April 2026)",
+    "source": "55555.pdf",
+    "visiblePages": "page 9 onward in visible scan excerpt",
+    "status": "source-indexed; full paper transcription pending",
+    "sections": [
+      "Essay writing",
+      "Composition tasks"
+    ],
+    "marks": "Visible cover indicates 3 hours."
+  },
+  {
+    "id": "pp-2024-grammar",
+    "title": "Final – Grammar (April 2024)",
+    "source": "22222.pdf",
+    "visiblePages": "pages 3–9 of 50 (visible scan excerpt)",
+    "status": "source-indexed; full paper transcription pending",
+    "sections": [
+      "Word forms",
+      "Vocabulary in context",
+      "Grammar transformations",
+      "Passive voice",
+      "Reported speech",
+      "Sentence completion"
+    ],
+    "marks": "Visible cover indicates 2 hours."
+  },
+  {
+    "id": "pp-2024-composition",
+    "title": "Final – Composition (October 2024)",
+    "source": "11111.pdf",
+    "visiblePages": "pages 1–8 of 50 (visible scan excerpt)",
+    "status": "source-indexed; full paper transcription pending",
+    "sections": [
+      "Essay writing",
+      "Formal email/letter",
+      "Research summary",
+      "Reading comprehension and summary"
+    ],
+    "marks": "Visible cover indicates 3 hours."
+  }
+]

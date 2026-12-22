@@ -1,0 +1,146 @@
+[
+  {
+    "id": "al-01",
+    "term": "Achilles' heel",
+    "meaning": "A person's weak point or vulnerability.",
+    "background": "In Greek myth, Achilles was vulnerable at his heel.",
+    "example": "Poor password security became the company's Achilles' heel.",
+    "practice": {
+      "question": "What does 'Achilles' heel' mean?",
+      "answer": "A weakness or vulnerable point."
+    },
+    "sourceType": "supplementary"
+  },
+  {
+    "id": "al-02",
+    "term": "Sword of Damocles",
+    "meaning": "A constant threat or danger hanging over someone.",
+    "background": "Damocles experiences the threat of a sword suspended above him.",
+    "example": "The possibility of losing funding hung over the project like a Sword of Damocles.",
+    "practice": {
+      "question": "Use the allusion in a sentence about a constant threat.",
+      "answer": "The unresolved legal case was a Sword of Damocles."
+    },
+    "sourceType": "supplementary"
+  },
+  {
+    "id": "al-03",
+    "term": "Trojan horse",
+    "meaning": "Something that appears harmless but conceals a danger or hidden purpose.",
+    "background": "The wooden horse in the Greek story concealed Greek soldiers.",
+    "example": "The malicious attachment was a Trojan horse.",
+    "practice": {
+      "question": "What is a Trojan horse in figurative use?",
+      "answer": "A deceptive object or action hiding danger."
+    },
+    "sourceType": "supplementary"
+  },
+  {
+    "id": "al-04",
+    "term": "Pandora's box",
+    "meaning": "An action that releases many unexpected problems.",
+    "background": "Pandora's jar released troubles into the world in Greek myth.",
+    "example": "The careless decision opened a Pandora's box of disputes.",
+    "practice": {
+      "question": "Complete: The new policy opened a _____.",
+      "answer": "Pandora's box."
+    },
+    "sourceType": "supplementary"
+  },
+  {
+    "id": "al-05",
+    "term": "Pied Piper",
+    "meaning": "A person who attracts or leads others, sometimes deceptively.",
+    "background": "The Pied Piper of Hamelin leads the town's children away.",
+    "example": "The charismatic fraudster acted like a Pied Piper.",
+    "practice": {
+      "question": "What does the allusion emphasize?",
+      "answer": "Power to attract or lead followers."
+    },
+    "sourceType": "supplementary"
+  },
+  {
+    "id": "al-06",
+    "term": "Sphinx",
+    "meaning": "A mysterious person or riddle-like challenge.",
+    "background": "The Sphinx in Greek myth poses a riddle.",
+    "example": "The unexplained code remained a sphinx to the team.",
+    "practice": {
+      "question": "Use Sphinx to describe a difficult mystery.",
+      "answer": "The sealed archive was a sphinx."
+    },
+    "sourceType": "supplementary"
+  },
+  {
+    "id": "al-07",
+    "term": "Hercules",
+    "meaning": "A person of exceptional strength or someone facing a huge task.",
+    "background": "Hercules is famous for extraordinary strength and labours.",
+    "example": "Completing the restoration was a Herculean task.",
+    "practice": {
+      "question": "What does Herculean mean?",
+      "answer": "Requiring enormous strength or effort."
+    },
+    "sourceType": "supplementary"
+  },
+  {
+    "id": "al-08",
+    "term": "Rip Van Winkle",
+    "meaning": "Someone who is unaware of changes because of a long absence or sleep.",
+    "background": "The character sleeps for many years and returns to a changed world.",
+    "example": "After ten years abroad, he felt like Rip Van Winkle.",
+    "practice": {
+      "question": "What does the allusion suggest?",
+      "answer": "Being out of touch with changes."
+    },
+    "sourceType": "supplementary"
+  },
+  {
+    "id": "al-09",
+    "term": "Argus-eyed",
+    "meaning": "Extremely watchful or observant.",
+    "background": "Argus in Greek myth is a many-eyed watchman.",
+    "example": "The editor was Argus-eyed when checking the figures.",
+    "practice": {
+      "question": "Choose the meaning: careless / watchful / sleepy.",
+      "answer": "Watchful."
+    },
+    "sourceType": "supplementary"
+  },
+  {
+    "id": "al-10",
+    "term": "Gordian knot",
+    "meaning": "A very difficult problem solved by bold action.",
+    "background": "The legendary knot was cut by Alexander.",
+    "example": "The team used a bold approach to cut the Gordian knot.",
+    "practice": {
+      "question": "What is a Gordian knot?",
+      "answer": "A complex problem."
+    },
+    "sourceType": "supplementary"
+  },
+  {
+    "id": "al-11",
+    "term": "Midas touch",
+    "meaning": "An ability to make everything successful or profitable.",
+    "background": "King Midas is associated with turning things to gold.",
+    "example": "The entrepreneur seemed to have the Midas touch.",
+    "practice": {
+      "question": "What does Midas touch imply?",
+      "answer": "Exceptional success in making things profitable."
+    },
+    "sourceType": "supplementary"
+  },
+  {
+    "id": "al-12",
+    "term": "Nemesis",
+    "meaning": "A source of downfall or an opponent that brings retribution.",
+    "background": "Nemesis is associated with retribution in Greek tradition.",
+    "example": "Overconfidence became the team's nemesis.",
+    "practice": {
+      "question": "What is a nemesis?",
+      "answer": "A cause of downfall or formidable rival."
+    },
+    "sourceType": "supplementary"
+  }
+]

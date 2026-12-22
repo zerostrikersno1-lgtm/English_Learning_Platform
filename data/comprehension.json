@@ -1,0 +1,136 @@
+[
+  {
+    "id": "rc-space-tourism",
+    "title": "The Advent of Space Tourism",
+    "source": "77777.pdf",
+    "sourcePages": "pages 8–9 of 26 (visible scan)",
+    "sourceType": "past-paper-derived",
+    "passage": "Space tourism, once confined to the realm of science fiction, has emerged as a tangible reality in recent years. Enabled by advancements in technology and driven by pioneering efforts of private space companies, the prospect of ordinary individuals journeying beyond Earth's atmosphere has captivated the public imagination. This burgeoning industry promises exhilarating adventures but also holds the potential to revolutionize understanding of the cosmos and the prospects for human habitation beyond our home planet. The journey towards space tourism began with government space agencies such as NASA and Roscosmos. Today, private companies have expanded access and are developing reusable launch systems and commercial passenger experiences. As the industry grows, it raises questions about safety, sustainability, equitable access and environmental impact.",
+    "questions": [
+      {
+        "id": "sp1",
+        "type": "short",
+        "question": "What distinguishes space tourism from traditional space exploration?",
+        "marks": 2,
+        "modelAnswer": "Space tourism involves private individuals travelling for an experience, whereas traditional exploration is generally conducted for scientific, governmental or research purposes.",
+        "answerStatus": "model"
+      },
+      {
+        "id": "sp2",
+        "type": "short",
+        "question": "What are the key technologies enabling space tourism today?",
+        "marks": 2,
+        "modelAnswer": "Advances in space technology, reusable launch systems and commercial spacecraft are helping to make space tourism possible.",
+        "answerStatus": "model"
+      },
+      {
+        "id": "sp3",
+        "type": "short",
+        "question": "What ethical considerations are associated with space tourism?",
+        "marks": 2,
+        "modelAnswer": "Safety, environmental sustainability and fair access are important ethical considerations.",
+        "answerStatus": "model"
+      }
+    ]
+  },
+  {
+    "id": "rc-money",
+    "title": "Money",
+    "source": "77777.pdf",
+    "sourcePages": "pages 4–6 of 26 (visible scan)",
+    "sourceType": "past-paper-derived",
+    "passage": "Money is one of the most important inventions in human history. It helps people who do not know or trust each other to trade. If you have enough money, you can go into a store and walk out with a candy bar. The passage traces earlier systems of exchange, including credit and debt, and explains how money makes trade easier between people who may not know one another. It also discusses trust, reputation and the development of modern credit systems.",
+    "questions": [
+      {
+        "id": "mn1",
+        "type": "mcq",
+        "question": "Which is the main point about money in the text?",
+        "options": [
+          "Money unfairly flows to the richest people",
+          "Money allows people who do not know or trust each other to trade",
+          "Money is the root of all evil",
+          "Money can purchase many things but it cannot buy happiness"
+        ],
+        "answer": 1,
+        "marks": 1,
+        "explanation": "The passage identifies money as a medium that enables exchange between people who may not know or trust each other."
+      }
+    ]
+  },
+  {
+    "id": "rc-language",
+    "title": "The Evolution of Human Language",
+    "source": "77777.pdf",
+    "sourcePages": "pages 1–3 of 26 (visible scan; scan excerpt)",
+    "sourceType": "past-paper-derived",
+    "passage": "The supplied reading passage discusses the relationship between handedness, brain function and language. It describes research into the roles of the left and right hemispheres and notes that language processing is mainly associated with the left hemisphere, while brain functions are distributed and interconnected. The passage also considers handedness and the limits of simple explanations of human brain specialization.",
+    "questions": [
+      {
+        "id": "hl1",
+        "type": "short",
+        "question": "Which hemisphere is mainly associated with language processing in the passage?",
+        "marks": 1,
+        "modelAnswer": "The left hemisphere.",
+        "answerStatus": "model"
+      },
+      {
+        "id": "hl2",
+        "type": "short",
+        "question": "Does the passage suggest that one single biological component determines handedness?",
+        "marks": 1,
+        "modelAnswer": "No. It indicates that handedness is influenced by multiple factors.",
+        "answerStatus": "model"
+      }
+    ]
+  },
+  {
+    "id": "rc-green-wave",
+    "title": "The Green Wave Revolution in Mainstream Shopping",
+    "source": "44444.pdf",
+    "sourcePages": "pages 1–3 of 50 (visible scan)",
+    "sourceType": "past-paper-derived",
+    "passage": "The passage describes a shift in mainstream shopping towards environmental awareness and sustainable consumer behaviour. It discusses consumers choosing products aligned with their values, businesses adopting eco-friendly practices and challenges such as upfront costs, transparency and greenwashing.",
+    "questions": [
+      {
+        "id": "gw1",
+        "type": "short",
+        "question": "What is the 'Green Wave' in the context of mainstream shopping?",
+        "marks": 2,
+        "modelAnswer": "It is a shift towards environmentally responsible consumer behaviour and sustainable purchasing choices.",
+        "answerStatus": "model"
+      },
+      {
+        "id": "gw2",
+        "type": "short",
+        "question": "Why is transparency important in the Green Wave?",
+        "marks": 2,
+        "modelAnswer": "Transparency helps consumers assess whether sustainability claims are genuine and supports trust.",
+        "answerStatus": "model"
+      }
+    ]
+  },
+  {
+    "id": "rc-space-tourism-practice",
+    "title": "Reading strategy: identifying main ideas",
+    "source": "Supplementary",
+    "sourcePages": "—",
+    "sourceType": "supplementary",
+    "passage": "When reading an unfamiliar passage, first identify its topic and purpose. Then locate the main idea of each paragraph, distinguish supporting details from examples, and use context to infer unfamiliar vocabulary. For True / False / Not Given questions, decide whether the statement agrees with, contradicts, or is not addressed by the passage.",
+    "questions": [
+      {
+        "id": "rs1",
+        "type": "mcq",
+        "question": "What should a reader identify first when approaching an unfamiliar passage?",
+        "options": [
+          "Every difficult word",
+          "The topic and purpose",
+          "The final punctuation mark",
+          "The author's biography"
+        ],
+        "answer": 1,
+        "marks": 1,
+        "explanation": "The topic and purpose provide a framework for understanding the details."
+      }
+    ]
+  }
+]

@@ -1,0 +1,103 @@
+[
+  {
+    "id": "wr-01",
+    "title": "Paragraph Writing",
+    "objective": "Write one coherent paragraph around a clear controlling idea.",
+    "structure": [
+      "Topic sentence",
+      "Supporting explanation and evidence",
+      "Concluding sentence"
+    ],
+    "template": "[Topic sentence]. [Supporting point 1 and explanation]. [Supporting point 2 or example]. [Concluding sentence linking back to the topic].",
+    "practice": "Write a 120-word paragraph on the importance of time management for students.",
+    "checklist": [
+      "One clear main idea",
+      "Logical supporting details",
+      "Appropriate linking words",
+      "Correct sentence structure",
+      "Accurate punctuation"
+    ]
+  },
+  {
+    "id": "wr-02",
+    "title": "Essay Writing",
+    "objective": "Plan and write a coherent academic essay.",
+    "structure": [
+      "Introduction with context and thesis",
+      "Body paragraphs with topic sentences and support",
+      "Conclusion that synthesizes the argument"
+    ],
+    "template": "Introduction: introduce the issue and state your position. Body: develop one main point per paragraph with examples. Conclusion: summarize the argument and reinforce the thesis.",
+    "practice": "Write a 200–250 word essay discussing whether school uniforms are necessary.",
+    "checklist": [
+      "Clear thesis",
+      "Organized paragraphs",
+      "Relevant examples",
+      "Balanced argument where appropriate",
+      "Formal register",
+      "Proofread grammar"
+    ]
+  },
+  {
+    "id": "wr-03",
+    "title": "Summary Writing",
+    "objective": "Condense the main ideas without unnecessary examples or personal opinion.",
+    "structure": [
+      "Identify central ideas",
+      "Remove repetition and minor detail",
+      "Paraphrase accurately",
+      "Meet the word limit"
+    ],
+    "template": "The passage explains that [main idea]. It highlights [key point 1] and [key point 2], while showing that [overall conclusion].",
+    "practice": "Summarize a passage in 50–60 words.",
+    "checklist": [
+      "Main ideas retained",
+      "No unsupported opinions",
+      "Own words used appropriately",
+      "Within word limit",
+      "Clear and grammatical"
+    ]
+  },
+  {
+    "id": "wr-04",
+    "title": "Formal Letter",
+    "objective": "Write a clear and appropriately formal letter.",
+    "structure": [
+      "Sender's address and date",
+      "Recipient details",
+      "Salutation",
+      "Purpose and details",
+      "Polite closing and signature"
+    ],
+    "template": "Dear Sir/Madam, I am writing to ... [explain the purpose, relevant facts and requested action]. Thank you for your attention. Yours faithfully, [Name].",
+    "practice": "Write a letter to the principal requesting permission to organize an English literary event.",
+    "checklist": [
+      "Formal tone",
+      "Clear purpose",
+      "Relevant details",
+      "Polite request",
+      "Correct layout"
+    ]
+  },
+  {
+    "id": "wr-05",
+    "title": "Argumentative Writing",
+    "objective": "Present a defensible position supported by reasons and evidence.",
+    "structure": [
+      "Define the issue",
+      "State a clear position",
+      "Develop reasons and examples",
+      "Address a counterargument",
+      "Conclude"
+    ],
+    "template": "Although some argue that [counterargument], I believe [position] because [reason 1] and [reason 2].",
+    "practice": "Discuss whether social media should be restricted for children under sixteen.",
+    "checklist": [
+      "Clear position",
+      "Logical reasoning",
+      "Relevant examples",
+      "Fair counterargument",
+      "Coherent conclusion"
+    ]
+  }
+]

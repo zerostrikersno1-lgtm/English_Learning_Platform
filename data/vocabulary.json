@@ -1,0 +1,142 @@
+[
+  {
+    "id": "v-01",
+    "word": "sustainable",
+    "meaning": "Able to continue over time without exhausting resources or causing unacceptable harm.",
+    "example": "The college introduced sustainable waste-management practices.",
+    "synonyms": [
+      "durable",
+      "maintainable"
+    ],
+    "antonyms": [
+      "unsustainable"
+    ],
+    "sourceType": "supplementary"
+  },
+  {
+    "id": "v-02",
+    "word": "meticulous",
+    "meaning": "Very careful and precise about details.",
+    "example": "The editor made a meticulous review of the essay.",
+    "synonyms": [
+      "thorough",
+      "careful"
+    ],
+    "antonyms": [
+      "careless"
+    ],
+    "sourceType": "supplementary"
+  },
+  {
+    "id": "v-03",
+    "word": "profound",
+    "meaning": "Very great, deep or intense.",
+    "example": "The discovery had a profound effect on science.",
+    "synonyms": [
+      "deep",
+      "significant"
+    ],
+    "antonyms": [
+      "superficial"
+    ],
+    "sourceType": "supplementary"
+  },
+  {
+    "id": "v-04",
+    "word": "deteriorate",
+    "meaning": "To become worse in quality or condition.",
+    "example": "Air quality may deteriorate during a pollution event.",
+    "synonyms": [
+      "decline",
+      "worsen"
+    ],
+    "antonyms": [
+      "improve"
+    ],
+    "sourceType": "supplementary"
+  },
+  {
+    "id": "v-05",
+    "word": "equitable",
+    "meaning": "Fair and impartial.",
+    "example": "The policy aims to provide equitable access to education.",
+    "synonyms": [
+      "fair",
+      "just"
+    ],
+    "antonyms": [
+      "unfair"
+    ],
+    "sourceType": "supplementary"
+  },
+  {
+    "id": "v-06",
+    "word": "conventional",
+    "meaning": "Based on what is generally accepted or traditionally done.",
+    "example": "The study compares conventional and modern methods.",
+    "synonyms": [
+      "traditional",
+      "customary"
+    ],
+    "antonyms": [
+      "unconventional"
+    ],
+    "sourceType": "supplementary"
+  },
+  {
+    "id": "v-07",
+    "word": "consequence",
+    "meaning": "A result or effect of an action or condition.",
+    "example": "Every decision has a consequence.",
+    "synonyms": [
+      "result",
+      "outcome"
+    ],
+    "antonyms": [
+      "cause"
+    ],
+    "sourceType": "supplementary"
+  },
+  {
+    "id": "v-08",
+    "word": "unprecedented",
+    "meaning": "Never known or experienced before.",
+    "example": "The region experienced unprecedented rainfall.",
+    "synonyms": [
+      "unparalleled",
+      "novel"
+    ],
+    "antonyms": [
+      "ordinary"
+    ],
+    "sourceType": "supplementary"
+  },
+  {
+    "id": "v-09",
+    "word": "ambiguous",
+    "meaning": "Having more than one possible meaning; unclear.",
+    "example": "The instruction was ambiguous.",
+    "synonyms": [
+      "unclear",
+      "vague"
+    ],
+    "antonyms": [
+      "clear"
+    ],
+    "sourceType": "supplementary"
+  },
+  {
+    "id": "v-10",
+    "word": "resilient",
+    "meaning": "Able to recover quickly from difficulty.",
+    "example": "A resilient community can adapt to change.",
+    "synonyms": [
+      "adaptable",
+      "tough"
+    ],
+    "antonyms": [
+      "fragile"
+    ],
+    "sourceType": "supplementary"
+  }
+]

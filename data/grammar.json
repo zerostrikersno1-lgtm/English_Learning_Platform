@@ -1,0 +1,302 @@
+[
+  {
+    "id": "gr-01",
+    "title": "Parts of Speech",
+    "objective": "Identify the function of each word in a sentence.",
+    "explanation": "Nouns name people, places, things or ideas. Verbs express actions or states. Adjectives describe nouns; adverbs modify verbs, adjectives or other adverbs. Pronouns replace nouns. Prepositions show relationships; conjunctions connect units; interjections express emotion.",
+    "examples": [
+      "The careful student answered confidently."
+    ],
+    "commonMistakes": [
+      "Do not confuse an adjective describing a noun with an adverb describing an action."
+    ],
+    "difficulty": "beginner",
+    "sourceType": "supplementary",
+    "practice": []
+  },
+  {
+    "id": "gr-02",
+    "title": "Present Simple",
+    "objective": "Use the present simple for habits, facts and routines.",
+    "explanation": "Use the base verb with I/you/we/they. Add -s or -es with he/she/it. Use do/does for questions and negatives.",
+    "examples": [
+      "She studies every evening. / Does she study every evening?"
+    ],
+    "commonMistakes": [
+      "Do not use does with a verb that already has -s: Does she studies? is incorrect."
+    ],
+    "difficulty": "beginner",
+    "sourceType": "supplementary",
+    "practice": []
+  },
+  {
+    "id": "gr-03",
+    "title": "Present Continuous",
+    "objective": "Describe an action happening now or around now.",
+    "explanation": "am/is/are + verb-ing. Use it for temporary actions and changing situations.",
+    "examples": [
+      "They are preparing for the examination."
+    ],
+    "commonMistakes": [
+      "Stative verbs such as know and believe are not normally used in continuous forms."
+    ],
+    "difficulty": "beginner",
+    "sourceType": "supplementary",
+    "practice": []
+  },
+  {
+    "id": "gr-04",
+    "title": "Past Simple",
+    "objective": "Describe completed actions in the past.",
+    "explanation": "Use the past form; regular verbs commonly take -ed, while irregular verbs have special forms. Questions and negatives use did + base verb.",
+    "examples": [
+      "We visited the library yesterday. / Did you visit the library?"
+    ],
+    "commonMistakes": [
+      "After did, use the base form: Did you went? is incorrect."
+    ],
+    "difficulty": "beginner",
+    "sourceType": "supplementary",
+    "practice": []
+  },
+  {
+    "id": "gr-05",
+    "title": "Present Perfect",
+    "objective": "Connect a past action or experience to the present.",
+    "explanation": "have/has + past participle. Common uses include experience, recent events and unfinished time periods.",
+    "examples": [
+      "I have completed the assignment."
+    ],
+    "commonMistakes": [
+      "Do not normally use a finished past-time expression such as yesterday with the present perfect."
+    ],
+    "difficulty": "intermediate",
+    "sourceType": "supplementary",
+    "practice": []
+  },
+  {
+    "id": "gr-06",
+    "title": "Articles",
+    "objective": "Choose a, an, the or no article appropriately.",
+    "explanation": "Use a/an for a singular countable noun introduced for the first time; the for something identifiable or specific; zero article for many general plural and uncountable nouns.",
+    "examples": [
+      "She bought a book. The book is interesting."
+    ],
+    "commonMistakes": [
+      "An is based on sound, not spelling: an hour, a university."
+    ],
+    "difficulty": "beginner",
+    "sourceType": "supplementary",
+    "practice": []
+  },
+  {
+    "id": "gr-07",
+    "title": "Prepositions",
+    "objective": "Express time, place, movement and relationships.",
+    "explanation": "Common time patterns: at 6.00, on Monday, in July. Place: at a point, on a surface, in an enclosed area; usage depends on context.",
+    "examples": [
+      "The class begins at 8.00 on Monday in July."
+    ],
+    "commonMistakes": [
+      "Avoid translating prepositions word-for-word from another language."
+    ],
+    "difficulty": "beginner",
+    "sourceType": "supplementary",
+    "practice": []
+  },
+  {
+    "id": "gr-08",
+    "title": "Subject–Verb Agreement",
+    "objective": "Match the verb to its grammatical subject.",
+    "explanation": "A singular third-person subject takes a singular present-tense verb. Ignore intervening phrases when identifying the subject. Some indefinite pronouns are singular.",
+    "examples": [
+      "The list of topics is long."
+    ],
+    "commonMistakes": [
+      "The verb agrees with the head of the subject, not the nearest noun."
+    ],
+    "difficulty": "intermediate",
+    "sourceType": "supplementary",
+    "practice": []
+  },
+  {
+    "id": "gr-09",
+    "title": "Modal Verbs",
+    "objective": "Express ability, permission, possibility, obligation and advice.",
+    "explanation": "Modal + base verb. Modals do not take -s in the third person. Common forms include can, could, may, might, must, should and ought to.",
+    "examples": [
+      "You should revise daily. / The work can be completed."
+    ],
+    "commonMistakes": [
+      "Do not write to after most central modals: can to swim is incorrect."
+    ],
+    "difficulty": "intermediate",
+    "sourceType": "supplementary",
+    "practice": []
+  },
+  {
+    "id": "gr-10",
+    "title": "Passive Voice",
+    "objective": "Focus on the receiver of an action.",
+    "explanation": "Object + appropriate form of be + past participle (+ by-agent). Keep the tense and meaning consistent. Modal passive: modal + be + past participle.",
+    "examples": [
+      "The report was prepared by the students."
+    ],
+    "commonMistakes": [
+      "Only verbs that can take an object normally form a standard passive."
+    ],
+    "difficulty": "intermediate",
+    "sourceType": "supplementary",
+    "practice": []
+  },
+  {
+    "id": "gr-11",
+    "title": "Reported Speech",
+    "objective": "Report what someone said without quoting the exact words.",
+    "explanation": "Remove quotation marks; adjust pronouns and time/place expressions as needed. Backshift tense when the reporting context requires it. Questions use statement word order.",
+    "examples": [
+      "Direct: She said, “I am tired.” Indirect: She said that she was tired."
+    ],
+    "commonMistakes": [
+      "Do not retain question inversion in reported questions: He asked where I was, not where was I."
+    ],
+    "difficulty": "intermediate",
+    "sourceType": "supplementary",
+    "practice": []
+  },
+  {
+    "id": "gr-12",
+    "title": "Question Tags",
+    "objective": "Add a short question to check or confirm information.",
+    "explanation": "Positive statement → negative tag; negative statement → positive tag. Reuse the auxiliary. If there is no auxiliary, use do/does/did. Let’s → shall we? Imperatives commonly use will you?",
+    "examples": [
+      "She is ready, isn't she? / They play cricket, don't they?"
+    ],
+    "commonMistakes": [
+      "Use the correct subject pronoun in the tag."
+    ],
+    "difficulty": "intermediate",
+    "sourceType": "supplementary",
+    "practice": []
+  },
+  {
+    "id": "gr-13",
+    "title": "Conditional Sentences",
+    "objective": "Describe conditions and their results.",
+    "explanation": "Zero: if + present, present (general truth). First: if + present, will + base (real future possibility). Second: if + past, would + base (hypothetical present/future). Third: if + past perfect, would have + past participle (hypothetical past).",
+    "examples": [
+      "If you heat ice, it melts. / If I had studied, I would have passed."
+    ],
+    "commonMistakes": [
+      "Do not normally put will in the if-clause of a first conditional."
+    ],
+    "difficulty": "intermediate",
+    "sourceType": "supplementary",
+    "practice": []
+  },
+  {
+    "id": "gr-14",
+    "title": "Conjunctions",
+    "objective": "Connect words, phrases and clauses.",
+    "explanation": "Coordinating conjunctions include and, but, or, so. Subordinating conjunctions include because, although, when and if. Correlative pairs include either...or and not only...but also.",
+    "examples": [
+      "Although it was raining, we continued."
+    ],
+    "commonMistakes": [
+      "Keep parallel grammatical structures after paired conjunctions."
+    ],
+    "difficulty": "beginner",
+    "sourceType": "supplementary",
+    "practice": []
+  },
+  {
+    "id": "gr-15",
+    "title": "Degrees of Comparison",
+    "objective": "Compare qualities using positive, comparative and superlative forms.",
+    "explanation": "Short adjectives often take -er/-est; longer adjectives often use more/most. Irregular forms include good/better/best and bad/worse/worst.",
+    "examples": [
+      "Mina is taller than Nila. / Mina is the tallest."
+    ],
+    "commonMistakes": [
+      "Avoid double comparison: more taller is incorrect."
+    ],
+    "difficulty": "intermediate",
+    "sourceType": "supplementary",
+    "practice": []
+  },
+  {
+    "id": "gr-16",
+    "title": "Sentence Structures",
+    "objective": "Recognise clauses and sentence patterns.",
+    "explanation": "A simple sentence has one independent clause. A compound sentence joins independent clauses. A complex sentence contains an independent clause and at least one dependent clause.",
+    "examples": [
+      "Although it rained, the match continued."
+    ],
+    "commonMistakes": [
+      "A long sentence is not automatically a complex sentence; identify clauses."
+    ],
+    "difficulty": "intermediate",
+    "sourceType": "supplementary",
+    "practice": []
+  },
+  {
+    "id": "gr-17",
+    "title": "Punctuation",
+    "objective": "Use punctuation to make meaning clear.",
+    "explanation": "Use a full stop for a statement, a question mark for a direct question, commas to separate items or clauses, apostrophes for possession/contractions, and quotation marks for direct speech.",
+    "examples": [
+      "The student's book is here."
+    ],
+    "commonMistakes": [
+      "Do not use an apostrophe to form an ordinary plural."
+    ],
+    "difficulty": "beginner",
+    "sourceType": "supplementary",
+    "practice": []
+  },
+  {
+    "id": "gr-18",
+    "title": "Common Grammatical Errors",
+    "objective": "Recognise and correct frequent errors.",
+    "explanation": "Check subject–verb agreement, tense consistency, articles, countability, pronoun reference, word forms and sentence fragments.",
+    "examples": [
+      "Incorrect: She go to class. Correct: She goes to class."
+    ],
+    "commonMistakes": [
+      "Proofread for one error category at a time."
+    ],
+    "difficulty": "beginner",
+    "sourceType": "supplementary",
+    "practice": []
+  },
+  {
+    "id": "gr-19",
+    "title": "Gerunds and Infinitives",
+    "objective": "Choose -ing or to + base verb after particular verbs and patterns.",
+    "explanation": "Some verbs take gerunds (enjoy reading); others take infinitives (decide to leave). Some change meaning depending on the form (stop smoking / stop to smoke).",
+    "examples": [
+      "He enjoys reading poetry."
+    ],
+    "commonMistakes": [
+      "Learn common verb patterns rather than assuming one universal rule."
+    ],
+    "difficulty": "advanced",
+    "sourceType": "supplementary",
+    "practice": []
+  },
+  {
+    "id": "gr-20",
+    "title": "Relative Clauses",
+    "objective": "Add information about a noun using a relative clause.",
+    "explanation": "Use who for people, which for things, that for people/things in defining clauses, and whose for possession. Non-defining clauses are separated by commas.",
+    "examples": [
+      "The student who won the prize is my friend."
+    ],
+    "commonMistakes": [
+      "Do not use that in a non-defining relative clause."
+    ],
+    "difficulty": "advanced",
+    "sourceType": "supplementary",
+    "practice": []
+  }
+]

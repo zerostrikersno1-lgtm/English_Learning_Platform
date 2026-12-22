@@ -1,0 +1,642 @@
+[
+  {
+    "id": "q-001",
+    "topic": "Present Simple",
+    "type": "mcq",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "She go to college every day.",
+      "She goes to college every day.",
+      "She going to college every day.",
+      "She gone to college every day."
+    ],
+    "answer": 1,
+    "explanation": "A third-person singular subject takes the -s form in the present simple.",
+    "difficulty": "beginner",
+    "sourceType": "model-practice"
+  },
+  {
+    "id": "q-002",
+    "topic": "Articles",
+    "type": "mcq",
+    "question": "Choose the correct article: He is ___ honest man.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "answer": 1,
+    "explanation": "Honest begins with a vowel sound, so an is used.",
+    "difficulty": "beginner",
+    "sourceType": "model-practice"
+  },
+  {
+    "id": "q-003",
+    "topic": "Prepositions",
+    "type": "mcq",
+    "question": "The meeting begins ___ 9.00 a.m.",
+    "options": [
+      "in",
+      "on",
+      "at",
+      "by"
+    ],
+    "answer": 2,
+    "explanation": "Use at with a specific clock time.",
+    "difficulty": "beginner",
+    "sourceType": "model-practice"
+  },
+  {
+    "id": "q-004",
+    "topic": "Subject–Verb Agreement",
+    "type": "mcq",
+    "question": "The list of names ___ on the desk.",
+    "options": [
+      "are",
+      "were",
+      "is",
+      "have"
+    ],
+    "answer": 2,
+    "explanation": "The head noun list is singular.",
+    "difficulty": "beginner",
+    "sourceType": "model-practice"
+  },
+  {
+    "id": "q-005",
+    "topic": "Passive Voice",
+    "type": "mcq",
+    "question": "Choose the correct passive: They built the bridge in 1990.",
+    "options": [
+      "The bridge is built in 1990.",
+      "The bridge was built in 1990.",
+      "The bridge has built in 1990.",
+      "The bridge built in 1990."
+    ],
+    "answer": 1,
+    "explanation": "The past simple passive is was/were + past participle.",
+    "difficulty": "beginner",
+    "sourceType": "model-practice"
+  },
+  {
+    "id": "q-006",
+    "topic": "Reported Speech",
+    "type": "mcq",
+    "question": "He said, “I am tired.” Choose the usual reported form.",
+    "options": [
+      "He said that I am tired.",
+      "He said that he was tired.",
+      "He says that he tired.",
+      "He said he is tiring."
+    ],
+    "answer": 1,
+    "explanation": "Pronoun and tense shift are appropriate in the usual backshifted report.",
+    "difficulty": "beginner",
+    "sourceType": "model-practice"
+  },
+  {
+    "id": "q-007",
+    "topic": "Question Tags",
+    "type": "mcq",
+    "question": "She can swim, ___?",
+    "options": [
+      "doesn't she",
+      "can't she",
+      "can she",
+      "isn't she"
+    ],
+    "answer": 1,
+    "explanation": "A positive statement takes a negative tag using the same modal.",
+    "difficulty": "beginner",
+    "sourceType": "model-practice"
+  },
+  {
+    "id": "q-008",
+    "topic": "Conditionals",
+    "type": "mcq",
+    "question": "If you heat ice, it ___.",
+    "options": [
+      "melt",
+      "melts",
+      "will melted",
+      "would melt"
+    ],
+    "answer": 1,
+    "explanation": "The zero conditional expresses a general truth: present simple in both clauses.",
+    "difficulty": "beginner",
+    "sourceType": "model-practice"
+  },
+  {
+    "id": "q-009",
+    "topic": "Degrees of Comparison",
+    "type": "mcq",
+    "question": "This is the ___ of the three options.",
+    "options": [
+      "good",
+      "better",
+      "best",
+      "more good"
+    ],
+    "answer": 2,
+    "explanation": "Use the superlative best when comparing three or more.",
+    "difficulty": "beginner",
+    "sourceType": "model-practice"
+  },
+  {
+    "id": "q-010",
+    "topic": "Modals",
+    "type": "mcq",
+    "question": "You ___ wear a seat belt; it is required by law.",
+    "options": [
+      "might",
+      "must",
+      "could",
+      "would"
+    ],
+    "answer": 1,
+    "explanation": "Must expresses strong obligation.",
+    "difficulty": "beginner",
+    "sourceType": "model-practice"
+  },
+  {
+    "id": "q-011",
+    "topic": "Sentence Transformation",
+    "type": "mcq",
+    "question": "Choose a suitable transformation: The box is too heavy to lift.",
+    "options": [
+      "The box is so heavy that I cannot lift it.",
+      "The box is heavy enough to lift.",
+      "The box is not heavy.",
+      "The box is too light to lift."
+    ],
+    "answer": 0,
+    "explanation": "Too + adjective + to can become so + adjective + that + subject + cannot + verb.",
+    "difficulty": "beginner",
+    "sourceType": "model-practice"
+  },
+  {
+    "id": "q-012",
+    "topic": "Sentence Transformation",
+    "type": "mcq",
+    "question": "Choose the correct completion: No sooner had he arrived ___ it began to rain.",
+    "options": [
+      "when",
+      "then",
+      "than",
+      "that"
+    ],
+    "answer": 2,
+    "explanation": "The correlative pattern is no sooner ... than.",
+    "difficulty": "beginner",
+    "sourceType": "model-practice"
+  },
+  {
+    "id": "q-013",
+    "topic": "Vocabulary",
+    "type": "mcq",
+    "question": "Which word is closest in meaning to 'meticulous'?",
+    "options": [
+      "careless",
+      "thorough",
+      "uncertain",
+      "rapid"
+    ],
+    "answer": 1,
+    "explanation": "Meticulous means very careful and precise.",
+    "difficulty": "beginner",
+    "sourceType": "model-practice"
+  },
+  {
+    "id": "q-014",
+    "topic": "Vocabulary",
+    "type": "mcq",
+    "question": "Which is the opposite of 'deteriorate'?",
+    "options": [
+      "decline",
+      "worsen",
+      "improve",
+      "damage"
+    ],
+    "answer": 2,
+    "explanation": "Improve is the opposite of deteriorate.",
+    "difficulty": "beginner",
+    "sourceType": "model-practice"
+  },
+  {
+    "id": "q-015",
+    "topic": "Literature",
+    "type": "mcq",
+    "question": "In poetry, an apostrophe is:",
+    "options": [
+      "A direct address to an absent person, object or idea",
+      "A punctuation error",
+      "A repeated rhyme",
+      "A comparison using like"
+    ],
+    "answer": 0,
+    "explanation": "Apostrophe is a figure of speech in which the speaker directly addresses an absent or non-human subject.",
+    "difficulty": "beginner",
+    "sourceType": "model-practice"
+  },
+  {
+    "id": "q-016",
+    "topic": "Reading",
+    "type": "mcq",
+    "question": "For a True / False / Not Given question, 'Not Given' means:",
+    "options": [
+      "The statement is definitely false",
+      "The passage supports it",
+      "The passage does not provide enough information",
+      "The statement is a personal opinion"
+    ],
+    "answer": 2,
+    "explanation": "Not Given is used when the passage neither confirms nor contradicts the statement.",
+    "difficulty": "beginner",
+    "sourceType": "model-practice"
+  },
+  {
+    "id": "q-017",
+    "topic": "Writing",
+    "type": "mcq",
+    "question": "Which sentence is most appropriate for a formal academic essay?",
+    "options": [
+      "Kids nowadays are glued to phones.",
+      "Mobile devices are widely used by young people.",
+      "Phones are super cool.",
+      "Everyone knows phones are bad."
+    ],
+    "answer": 1,
+    "explanation": "The option uses a neutral, formal register.",
+    "difficulty": "beginner",
+    "sourceType": "model-practice"
+  },
+  {
+    "id": "q-018",
+    "topic": "Parts of Speech",
+    "type": "mcq",
+    "question": "In 'The careful student answered confidently', the word 'careful' is a:",
+    "options": [
+      "noun",
+      "verb",
+      "adjective",
+      "adverb"
+    ],
+    "answer": 2,
+    "explanation": "Careful describes the noun student.",
+    "difficulty": "beginner",
+    "sourceType": "model-practice"
+  },
+  {
+    "id": "q-019",
+    "topic": "Present Perfect",
+    "type": "mcq",
+    "question": "Choose the correct form: She ___ her assignment.",
+    "options": [
+      "has completed",
+      "have completed",
+      "is complete",
+      "completed has"
+    ],
+    "answer": 0,
+    "explanation": "Present perfect uses has/have + past participle.",
+    "difficulty": "beginner",
+    "sourceType": "model-practice"
+  },
+  {
+    "id": "q-020",
+    "topic": "Relative Clauses",
+    "type": "mcq",
+    "question": "The student ___ won the prize is my friend.",
+    "options": [
+      "which",
+      "who",
+      "where",
+      "whose"
+    ],
+    "answer": 1,
+    "explanation": "Who is used for people as the subject of a relative clause.",
+    "difficulty": "beginner",
+    "sourceType": "model-practice"
+  },
+  {
+    "id": "q-021",
+    "topic": "Parts of Speech",
+    "type": "mcq",
+    "question": "Which statement best reflects the rule for parts of speech?",
+    "options": [
+      "Nouns name people, places, things or ideas. Verbs express actions or states. Adjectives describe nouns; adverbs modify verbs, adjectives or other adverbs. Pronouns replace nouns. Prepositions show relationships; conjunctions connect units; interjections express emotion.",
+      "The rule is to ignore tense and subject agreement.",
+      "The rule applies only in poetry.",
+      "There is no consistent grammatical pattern."
+    ],
+    "answer": 0,
+    "explanation": "Nouns name people, places, things or ideas. Verbs express actions or states. Adjectives describe nouns; adverbs modify verbs, adjectives or other adverbs. Pronouns replace nouns. Prepositions show relationships; conjunctions connect units; interjections express emotion.",
+    "difficulty": "beginner",
+    "sourceType": "model-practice"
+  },
+  {
+    "id": "q-022",
+    "topic": "Present Simple",
+    "type": "mcq",
+    "question": "Which statement best reflects the rule for present simple?",
+    "options": [
+      "Use the base verb with I/you/we/they. Add -s or -es with he/she/it. Use do/does for questions and negatives.",
+      "The rule is to ignore tense and subject agreement.",
+      "The rule applies only in poetry.",
+      "There is no consistent grammatical pattern."
+    ],
+    "answer": 0,
+    "explanation": "Use the base verb with I/you/we/they. Add -s or -es with he/she/it. Use do/does for questions and negatives.",
+    "difficulty": "beginner",
+    "sourceType": "model-practice"
+  },
+  {
+    "id": "q-023",
+    "topic": "Present Continuous",
+    "type": "mcq",
+    "question": "Which statement best reflects the rule for present continuous?",
+    "options": [
+      "am/is/are + verb-ing. Use it for temporary actions and changing situations.",
+      "The rule is to ignore tense and subject agreement.",
+      "The rule applies only in poetry.",
+      "There is no consistent grammatical pattern."
+    ],
+    "answer": 0,
+    "explanation": "am/is/are + verb-ing. Use it for temporary actions and changing situations.",
+    "difficulty": "beginner",
+    "sourceType": "model-practice"
+  },
+  {
+    "id": "q-024",
+    "topic": "Past Simple",
+    "type": "mcq",
+    "question": "Which statement best reflects the rule for past simple?",
+    "options": [
+      "Use the past form; regular verbs commonly take -ed, while irregular verbs have special forms. Questions and negatives use did + base verb.",
+      "The rule is to ignore tense and subject agreement.",
+      "The rule applies only in poetry.",
+      "There is no consistent grammatical pattern."
+    ],
+    "answer": 0,
+    "explanation": "Use the past form; regular verbs commonly take -ed, while irregular verbs have special forms. Questions and negatives use did + base verb.",
+    "difficulty": "beginner",
+    "sourceType": "model-practice"
+  },
+  {
+    "id": "q-025",
+    "topic": "Present Perfect",
+    "type": "mcq",
+    "question": "Which statement best reflects the rule for present perfect?",
+    "options": [
+      "have/has + past participle. Common uses include experience, recent events and unfinished time periods.",
+      "The rule is to ignore tense and subject agreement.",
+      "The rule applies only in poetry.",
+      "There is no consistent grammatical pattern."
+    ],
+    "answer": 0,
+    "explanation": "have/has + past participle. Common uses include experience, recent events and unfinished time periods.",
+    "difficulty": "intermediate",
+    "sourceType": "model-practice"
+  },
+  {
+    "id": "q-026",
+    "topic": "Articles",
+    "type": "mcq",
+    "question": "Which statement best reflects the rule for articles?",
+    "options": [
+      "Use a/an for a singular countable noun introduced for the first time; the for something identifiable or specific; zero article for many general plural and uncountable nouns.",
+      "The rule is to ignore tense and subject agreement.",
+      "The rule applies only in poetry.",
+      "There is no consistent grammatical pattern."
+    ],
+    "answer": 0,
+    "explanation": "Use a/an for a singular countable noun introduced for the first time; the for something identifiable or specific; zero article for many general plural and uncountable nouns.",
+    "difficulty": "beginner",
+    "sourceType": "model-practice"
+  },
+  {
+    "id": "q-027",
+    "topic": "Prepositions",
+    "type": "mcq",
+    "question": "Which statement best reflects the rule for prepositions?",
+    "options": [
+      "Common time patterns: at 6.00, on Monday, in July. Place: at a point, on a surface, in an enclosed area; usage depends on context.",
+      "The rule is to ignore tense and subject agreement.",
+      "The rule applies only in poetry.",
+      "There is no consistent grammatical pattern."
+    ],
+    "answer": 0,
+    "explanation": "Common time patterns: at 6.00, on Monday, in July. Place: at a point, on a surface, in an enclosed area; usage depends on context.",
+    "difficulty": "beginner",
+    "sourceType": "model-practice"
+  },
+  {
+    "id": "q-028",
+    "topic": "Subject–Verb Agreement",
+    "type": "mcq",
+    "question": "Which statement best reflects the rule for subject–verb agreement?",
+    "options": [
+      "A singular third-person subject takes a singular present-tense verb. Ignore intervening phrases when identifying the subject. Some indefinite pronouns are singular.",
+      "The rule is to ignore tense and subject agreement.",
+      "The rule applies only in poetry.",
+      "There is no consistent grammatical pattern."
+    ],
+    "answer": 0,
+    "explanation": "A singular third-person subject takes a singular present-tense verb. Ignore intervening phrases when identifying the subject. Some indefinite pronouns are singular.",
+    "difficulty": "intermediate",
+    "sourceType": "model-practice"
+  },
+  {
+    "id": "q-029",
+    "topic": "Modal Verbs",
+    "type": "mcq",
+    "question": "Which statement best reflects the rule for modal verbs?",
+    "options": [
+      "Modal + base verb. Modals do not take -s in the third person. Common forms include can, could, may, might, must, should and ought to.",
+      "The rule is to ignore tense and subject agreement.",
+      "The rule applies only in poetry.",
+      "There is no consistent grammatical pattern."
+    ],
+    "answer": 0,
+    "explanation": "Modal + base verb. Modals do not take -s in the third person. Common forms include can, could, may, might, must, should and ought to.",
+    "difficulty": "intermediate",
+    "sourceType": "model-practice"
+  },
+  {
+    "id": "q-030",
+    "topic": "Passive Voice",
+    "type": "mcq",
+    "question": "Which statement best reflects the rule for passive voice?",
+    "options": [
+      "Object + appropriate form of be + past participle (+ by-agent). Keep the tense and meaning consistent. Modal passive: modal + be + past participle.",
+      "The rule is to ignore tense and subject agreement.",
+      "The rule applies only in poetry.",
+      "There is no consistent grammatical pattern."
+    ],
+    "answer": 0,
+    "explanation": "Object + appropriate form of be + past participle (+ by-agent). Keep the tense and meaning consistent. Modal passive: modal + be + past participle.",
+    "difficulty": "intermediate",
+    "sourceType": "model-practice"
+  },
+  {
+    "id": "q-031",
+    "topic": "Reported Speech",
+    "type": "mcq",
+    "question": "Which statement best reflects the rule for reported speech?",
+    "options": [
+      "Remove quotation marks; adjust pronouns and time/place expressions as needed. Backshift tense when the reporting context requires it. Questions use statement word order.",
+      "The rule is to ignore tense and subject agreement.",
+      "The rule applies only in poetry.",
+      "There is no consistent grammatical pattern."
+    ],
+    "answer": 0,
+    "explanation": "Remove quotation marks; adjust pronouns and time/place expressions as needed. Backshift tense when the reporting context requires it. Questions use statement word order.",
+    "difficulty": "intermediate",
+    "sourceType": "model-practice"
+  },
+  {
+    "id": "q-032",
+    "topic": "Question Tags",
+    "type": "mcq",
+    "question": "Which statement best reflects the rule for question tags?",
+    "options": [
+      "Positive statement → negative tag; negative statement → positive tag. Reuse the auxiliary. If there is no auxiliary, use do/does/did. Let’s → shall we? Imperatives commonly use will you?",
+      "The rule is to ignore tense and subject agreement.",
+      "The rule applies only in poetry.",
+      "There is no consistent grammatical pattern."
+    ],
+    "answer": 0,
+    "explanation": "Positive statement → negative tag; negative statement → positive tag. Reuse the auxiliary. If there is no auxiliary, use do/does/did. Let’s → shall we? Imperatives commonly use will you?",
+    "difficulty": "intermediate",
+    "sourceType": "model-practice"
+  },
+  {
+    "id": "q-033",
+    "topic": "Conditional Sentences",
+    "type": "mcq",
+    "question": "Which statement best reflects the rule for conditional sentences?",
+    "options": [
+      "Zero: if + present, present (general truth). First: if + present, will + base (real future possibility). Second: if + past, would + base (hypothetical present/future). Third: if + past perfect, would have + past participle (hypothetical past).",
+      "The rule is to ignore tense and subject agreement.",
+      "The rule applies only in poetry.",
+      "There is no consistent grammatical pattern."
+    ],
+    "answer": 0,
+    "explanation": "Zero: if + present, present (general truth). First: if + present, will + base (real future possibility). Second: if + past, would + base (hypothetical present/future). Third: if + past perfect, would have + past participle (hypothetical past).",
+    "difficulty": "intermediate",
+    "sourceType": "model-practice"
+  },
+  {
+    "id": "q-034",
+    "topic": "Conjunctions",
+    "type": "mcq",
+    "question": "Which statement best reflects the rule for conjunctions?",
+    "options": [
+      "Coordinating conjunctions include and, but, or, so. Subordinating conjunctions include because, although, when and if. Correlative pairs include either...or and not only...but also.",
+      "The rule is to ignore tense and subject agreement.",
+      "The rule applies only in poetry.",
+      "There is no consistent grammatical pattern."
+    ],
+    "answer": 0,
+    "explanation": "Coordinating conjunctions include and, but, or, so. Subordinating conjunctions include because, although, when and if. Correlative pairs include either...or and not only...but also.",
+    "difficulty": "beginner",
+    "sourceType": "model-practice"
+  },
+  {
+    "id": "q-035",
+    "topic": "Degrees of Comparison",
+    "type": "mcq",
+    "question": "Which statement best reflects the rule for degrees of comparison?",
+    "options": [
+      "Short adjectives often take -er/-est; longer adjectives often use more/most. Irregular forms include good/better/best and bad/worse/worst.",
+      "The rule is to ignore tense and subject agreement.",
+      "The rule applies only in poetry.",
+      "There is no consistent grammatical pattern."
+    ],
+    "answer": 0,
+    "explanation": "Short adjectives often take -er/-est; longer adjectives often use more/most. Irregular forms include good/better/best and bad/worse/worst.",
+    "difficulty": "intermediate",
+    "sourceType": "model-practice"
+  },
+  {
+    "id": "q-036",
+    "topic": "Sentence Structures",
+    "type": "mcq",
+    "question": "Which statement best reflects the rule for sentence structures?",
+    "options": [
+      "A simple sentence has one independent clause. A compound sentence joins independent clauses. A complex sentence contains an independent clause and at least one dependent clause.",
+      "The rule is to ignore tense and subject agreement.",
+      "The rule applies only in poetry.",
+      "There is no consistent grammatical pattern."
+    ],
+    "answer": 0,
+    "explanation": "A simple sentence has one independent clause. A compound sentence joins independent clauses. A complex sentence contains an independent clause and at least one dependent clause.",
+    "difficulty": "intermediate",
+    "sourceType": "model-practice"
+  },
+  {
+    "id": "q-037",
+    "topic": "Punctuation",
+    "type": "mcq",
+    "question": "Which statement best reflects the rule for punctuation?",
+    "options": [
+      "Use a full stop for a statement, a question mark for a direct question, commas to separate items or clauses, apostrophes for possession/contractions, and quotation marks for direct speech.",
+      "The rule is to ignore tense and subject agreement.",
+      "The rule applies only in poetry.",
+      "There is no consistent grammatical pattern."
+    ],
+    "answer": 0,
+    "explanation": "Use a full stop for a statement, a question mark for a direct question, commas to separate items or clauses, apostrophes for possession/contractions, and quotation marks for direct speech.",
+    "difficulty": "beginner",
+    "sourceType": "model-practice"
+  },
+  {
+    "id": "q-038",
+    "topic": "Common Grammatical Errors",
+    "type": "mcq",
+    "question": "Which statement best reflects the rule for common grammatical errors?",
+    "options": [
+      "Check subject–verb agreement, tense consistency, articles, countability, pronoun reference, word forms and sentence fragments.",
+      "The rule is to ignore tense and subject agreement.",
+      "The rule applies only in poetry.",
+      "There is no consistent grammatical pattern."
+    ],
+    "answer": 0,
+    "explanation": "Check subject–verb agreement, tense consistency, articles, countability, pronoun reference, word forms and sentence fragments.",
+    "difficulty": "beginner",
+    "sourceType": "model-practice"
+  },
+  {
+    "id": "q-039",
+    "topic": "Gerunds and Infinitives",
+    "type": "mcq",
+    "question": "Which statement best reflects the rule for gerunds and infinitives?",
+    "options": [
+      "Some verbs take gerunds (enjoy reading); others take infinitives (decide to leave). Some change meaning depending on the form (stop smoking / stop to smoke).",
+      "The rule is to ignore tense and subject agreement.",
+      "The rule applies only in poetry.",
+      "There is no consistent grammatical pattern."
+    ],
+    "answer": 0,
+    "explanation": "Some verbs take gerunds (enjoy reading); others take infinitives (decide to leave). Some change meaning depending on the form (stop smoking / stop to smoke).",
+    "difficulty": "advanced",
+    "sourceType": "model-practice"
+  },
+  {
+    "id": "q-040",
+    "topic": "Relative Clauses",
+    "type": "mcq",
+    "question": "Which statement best reflects the rule for relative clauses?",
+    "options": [
+      "Use who for people, which for things, that for people/things in defining clauses, and whose for possession. Non-defining clauses are separated by commas.",
+      "The rule is to ignore tense and subject agreement.",
+      "The rule applies only in poetry.",
+      "There is no consistent grammatical pattern."
+    ],
+    "answer": 0,
+    "explanation": "Use who for people, which for things, that for people/things in defining clauses, and whose for possession. Non-defining clauses are separated by commas.",
+    "difficulty": "advanced",
+    "sourceType": "model-practice"
+  }
+]
